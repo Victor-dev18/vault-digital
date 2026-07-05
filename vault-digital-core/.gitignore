@@ -1,0 +1,11 @@
+# IntelliJ IDE files
+.idea/
+*.iml
+
+# Compiled output
+/out/
+/target/
+*.class
+
+# Database / Data files (Don't upload local user data)
+*.dat
