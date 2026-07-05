@@ -1,0 +1,25 @@
+# ========================
+# IDE & OS Files
+# ========================
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
+
+# ========================
+# Compiled Java & Build
+# ========================
+*.class
+/out/
+/target/
+/build/
+*.jar
+*.war
+
+# ========================
+# Data & Logs
+# ========================
+*.dat
+*.log
+*.sqlite
